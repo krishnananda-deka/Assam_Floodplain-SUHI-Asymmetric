@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+pymannkendall
+scikit-learn
+shap
+matplotlib
+seaborn
